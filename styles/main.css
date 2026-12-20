@@ -51,6 +51,12 @@ h2 {
 
 h3 {
     margin: 0;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+h4 {
+    margin: 0;
     font-size: 1em;
 }
 
@@ -68,12 +74,17 @@ ul {
 }
 
 section {
-    width: 820px;
+    width: 860px;
     margin-bottom: 30px;
 }
 
 a {
     color: #0eab00;
+}
+
+.fake-link {
+    color: rgb(111, 111, 111);
+    text-decoration: underline;
 }
 
 a:hover {
@@ -108,9 +119,9 @@ a:hover {
     gap: 28px;
 }
 
-@media (max-width: 815px) {
+@media (max-width: 930px) {
     section {
-        width: 500px;
+        width: 600px;
     }
     .flex-row {
         grid-template-columns: 1fr;
@@ -120,7 +131,7 @@ a:hover {
     }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 640px) {
     section {
         width: 330px;
     }
@@ -153,7 +164,7 @@ a:hover {
 }
 
 .highlight {
-    background-color: yellow;
+    background-color:#fbff8a;
 }
 
 .profile-image {
@@ -204,6 +215,12 @@ a:hover {
     gap: 12px;
 }
 
+/*.publication-list {
+    padding: 10px;
+    display: grid;
+
+}*/
+
 @media (max-width: 520px) {
     .updates-list {
         column-gap: 6px;
@@ -230,7 +247,7 @@ a:hover {
 }
 
 .pub-authors {
-    font-style: italic;
+    font-weight: 300;
 }
 
 .pub-conference {
